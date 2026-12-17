@@ -129,3 +129,46 @@ name {
 span.highlight {
   background-color: #ffffd0;
 }
+
+.news {
+  padding-left: 1.4em;
+  margin: 0.75em 0;
+  line-height: 1.45;
+}
+
+.news li + li {
+  margin-top: 0.45em;
+}
+
+.news-archive summary {
+  width: fit-content;
+  color: #1772d0;
+  cursor: pointer;
+}
+
+.news-archive summary:hover,
+.news-archive summary:focus-visible {
+  text-decoration: underline;
+}
+
+#astra-demo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 26 / 15;
+  border-radius: 5px;
+}
+
+.venue {
+  display: inline-block;
+  margin: 0.35em 0;
+  padding: 0.15em 0.45em;
+  border-radius: 4px;
+  font-size: 13px;
+  color: #164e86;
+  background: #eaf3fc;
+}
+
+.venue.oral {
+  color: #9d291e;
+  background: #ffede8;
+}

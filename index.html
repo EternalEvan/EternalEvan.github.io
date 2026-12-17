@@ -7,7 +7,7 @@
   <meta name="author" content="Yixuan Zhu">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20261217">
   <link rel="icon" type="image/png" href="images/icon.png">
 </head>
 
@@ -30,13 +30,13 @@
               </p>
               <p>
                 My research focuses on <b>unified multimodal understanding and generation</b>.
-                I explore how stronger multimodal capabilities can help models tackle long-horizon agentic tasks and push the boundaries of machine intelligence.
+                I am particularly interested in leveraging multimodal capabilities to enable <b>long-horizon agentic reasoning and execution</b>, with the ultimate goal of advancing general intelligence.
               </p>
               <p>
-                I am currently a researcher at <a href="https://seed.bytedance.com/en/"><img src="images/seed-logo.png" alt="" style="height:1.05em;width:auto;vertical-align:-0.15em;margin-right:0.28em">ByteDance Seed</a>.
-                I contribute to improving multimodal understanding in
-                <a href="https://seed.bytedance.com/en/seed2_1">Seed foundation models</a>
-                and developing multi-turn editing and agentic generation capabilities for
+                I am currently a researcher at <a href="https://seed.bytedance.com/en/"><img src="images/seed-logo.png" alt="" style="height:1.05em;width:auto;vertical-align:-0.15em;margin-right:0.28em">ByteDance Seed</a>,
+                working on multimodal understanding for
+                <a href="https://seed.bytedance.com/en/seed2_1">Seed foundation models</a>,
+                as well as multi-turn editing and agentic generation for
                 <a href="https://seed.bytedance.com/en/seedream5_5">Seedream</a> and
                 <a href="https://seed.bytedance.com/en/seedance2_5">Seedance</a>.
               </p>
@@ -58,51 +58,24 @@
           <tr>
           <td style="padding:20px;width:100%;vertical-align:middle">
             <heading>News</heading>
-
-            <p>
-              <li style="margin: 5px;">
+            <ul class="news">
+              <li>
                 <b>2026-01:</b> Two of our papers were accepted at ICLR 2026:
                 <a href="https://eternalevan.github.io/Astra-project/" target="_blank">Astra</a> (world model) and
                 <a href="https://eternalevan.github.io/VARestorer-proj/" target="_blank">VARestorer</a> (image super-resolution).
               </li>
-            </p>
-
-            <p>
-              <li style="margin: 5px;" >
-                <b>2025-11:</b> We introduced Astra, an interactive video world model.
-	            </li>
-            </p>
-
-            <p>
-              <li style="margin: 5px;" >
-                <b>2025-02:</b> FADE, our work on multimodal video editing, was accepted at CVPR 2025.
-	            </li>
-            </p>
-
-            <p>
-              <li style="margin: 5px;" >
-                <b>2025-01:</b> InstaRevive, our work on one-step image enhancement, was accepted at ICLR 2025.
-	            </li>
-            </p>
-
-
-            <p>
-              <li style="margin: 5px;" >
-                <b>2024-04:</b> FlowIE was selected for an <b>oral presentation</b> at CVPR 2024.
-	            </li>
-            </p>
-
-            <p>
-              <li style="margin: 5px;" >
-                <b>2024-02:</b> FlowIE (image enhancement) and DPMesh (3D human mesh recovery) were accepted at CVPR 2024.
-	            </li>
-            </p>
-
-            <p>
-                <li style="margin: 5px;" >
-                <b>2024-02:</b> Our paper on face swapping was accepted for publication in IEEE Transactions on Multimedia.
-            </li>
-            </p>
+              <li><b>2025-11:</b> We introduced Astra, an interactive video world model.</li>
+              <li><b>2025-02:</b> FADE, our work on multimodal video editing, was accepted at CVPR 2025.</li>
+              <li><b>2025-01:</b> InstaRevive, our work on one-step image enhancement, was accepted at ICLR 2025.</li>
+            </ul>
+            <details class="news-archive">
+              <summary>Earlier news</summary>
+              <ul class="news">
+                <li><b>2024-04:</b> FlowIE was selected for an <b>oral presentation</b> at CVPR 2024.</li>
+                <li><b>2024-02:</b> FlowIE (image enhancement) and DPMesh (3D human mesh recovery) were accepted at CVPR 2024.</li>
+                <li><b>2024-02:</b> Our paper on face swapping was accepted for publication in IEEE Transactions on Multimedia.</li>
+              </ul>
+            </details>
 
           </td>
         </tr>
@@ -215,20 +188,29 @@
 
         <tr>
           <td style="padding:20px;width:30%;max-width:30%" align="center">
-            <img style="width:100%;max-width:100%" src="images/astra.png" alt="dise">
+            <video id="astra-demo" src="images/astra-demo.mp4" poster="images/astra-demo.jpg"
+                   aria-label="Astra demo: a generated aerial view responding to camera controls"
+                   muted loop playsinline controls preload="none">
+              <a href="images/astra-demo.mp4">Watch the Astra demo</a>
+            </video>
+            <script>
+              if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+                document.getElementById('astra-demo').autoplay = true;
+              }
+            </script>
           </td>
           <td width="75%" valign="center">
             <papertitle>Astra: General Interactive World Model with Autoregressive Denoising</papertitle>
             <br>
             <strong>Yixuan Zhu</strong>, Jiaqi Feng, Wenzhao Zheng, Yuan Gao, Xin Tao, Pengfei Wan, Jie Zhou, Jiwen Lu
             <br>
-            <em>The Fourteenth International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2026
+            <strong class="venue">ICLR 2026</strong>
             <br>
             [<a href="https://arxiv.org/pdf/2512.08931" target="_blank">Paper</a>]
             [<a href="https://github.com/EternalEvan/Astra/" target="_blank">Code</a>]
             [<a href="https://eternalevan.github.io/Astra-project/" target="_blank">Project Page</a>]
             <br>
-            <p> We introduce Astra, an interactive world model that delivers realistic long-horizon video rollouts under a wide range of scenarios and action inputs.</p>
+            <p>Astra uses autoregressive denoising to generate long video sequences that respond to actions such as camera movements and robot commands.</p>
           </td>
         </tr>
 
@@ -241,13 +223,13 @@
             <br>
             <strong>Yixuan Zhu</strong>*, Shilin Ma*, Haolin Wang, Ao Li, Yanzhe Jing, Yansong Tang#, Lei Chen, Jiwen Lu, Jie Zhou
             <br>
-            <em>The Fourteenth International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2026
+            <strong class="venue">ICLR 2026</strong>
             <br>
             [<a href="https://openreview.net/pdf?id=T2Oihh7zN8" target="_blank">Paper</a>]
             [<a href="https://github.com/EternalEvan/VARestorer" target="_blank">Code</a>]
             [<a href="https://eternalevan.github.io/VARestorer-proj/" target="_blank">Project Page</a>]
             <br>
-            <p> We introduce VARestorer, a one-step VAR distillation framework for real-world image super-resolution that mitigates error accumulation.</p>
+            <p>VARestorer distills a visual autoregressive model into a single super-resolution step to reduce error accumulation.</p>
           </td>
         </tr>
 
@@ -258,14 +240,14 @@
           <td width="75%" valign="center">
             <papertitle>FADE: Frequency-Aware Diffusion Model Factorization for Video Editing</papertitle>
             <br>
-            <strong>Yixuan Zhu</strong>, Haolin Wang, Shilin Ma, Wenliang Zhao, Yansong Tang, Lei Chen#</strong>, Jie Zhou
+            <strong>Yixuan Zhu</strong>, Haolin Wang, Shilin Ma, Wenliang Zhao, Yansong Tang, Lei Chen#, Jie Zhou
             <br>
-            <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2025
+            <strong class="venue">CVPR 2025</strong>
             <br>
             [<a href="https://arxiv.org/abs/2506.05934" target="_blank">Paper</a>]
             [<a href="https://github.com/EternalEvan/FADE" target="_blank">Code</a>]
             <br>
-            <p> We introduce FADE—a training-free yet highly effective video editing approach that fully leverages the inherent priors from pre-trained video diffusion models via frequency-aware factorization. </p>
+            <p>FADE uses frequency-aware factorization to edit videos with a pretrained diffusion model, without additional training.</p>
           </td>
         </tr>
 
@@ -276,14 +258,14 @@
           <td width="75%" valign="center">
             <papertitle>InstaRevive: One-Step Image Enhancement via Dynamic Score Matching</papertitle>
             <br>
-            <strong>Yixuan Zhu*</strong>, Haolin Wang*, Ao Li, Wenliang Zhao, Yansong Tang, Jingxuan Niu, Lei Chen#</strong>, Jie Zhou, Jiwen Lu
+            <strong>Yixuan Zhu*</strong>, Haolin Wang*, Ao Li, Wenliang Zhao, Yansong Tang, Jingxuan Niu, Lei Chen#, Jie Zhou, Jiwen Lu
             <br>
-            <em>The Thirteenth International Conference on Learning Representations (<strong>ICLR</strong>)</em>, 2025
+            <strong class="venue">ICLR 2025</strong>
             <br>
             [<a href="https://openreview.net/pdf?id=G1CN7R5qwE" target="_blank">Paper</a>]
             [<a href="https://github.com/EternalEvan/InstaRevive" target="_blank">Code</a>]
             <br>
-            <p> We propose InstaRevive, a straightforward yet powerful image enhancement framework that employs score-based diffusion distillation to harness potent generative capability and minimize the sampling steps. </p>
+            <p>InstaRevive uses dynamic score matching to distill a diffusion model into a one-step image enhancer.</p>
           </td>
         </tr>
         
@@ -294,14 +276,14 @@
             <td width="75%" valign="center">
               <papertitle>FlowIE: Efficient Image Enhancement via Rectified Flow</papertitle>
               <br>
-              <strong>Yixuan Zhu*</strong>, Wenliang Zhao*, Ao Li, Yansong Tang#</strong>, Jie Zhou, Jiwen Lu
+              <strong>Yixuan Zhu*</strong>, Wenliang Zhao*, Ao Li, Yansong Tang#, Jie Zhou, Jiwen Lu
               <br>
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR Oral</strong>)</em>, 2024
+              <strong class="venue">CVPR 2024</strong> <strong class="venue oral">Oral</strong>
               <br>
               [<a href="https://arxiv.org/abs/2406.00508">Paper</a>]
               [<a href="https://github.com/EternalEvan/FlowIE">Code</a>]
               <br>
-              <p> We proposed a unified framework for various efficient image enhancement tasks with generative diffusion priors. </p>
+              <p>FlowIE combines rectified flow with pretrained diffusion priors to accelerate image enhancement across multiple tasks.</p>
             </td>
           </tr>	
           <tr>
@@ -313,13 +295,13 @@
               <br>
               <strong>Yixuan Zhu*</strong>, Ao Li*, Yansong Tang#, Wenliang Zhao, Jie Zhou, Jiwen Lu
               <br>
-              <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2024
+              <strong class="venue">CVPR 2024</strong>
               <br>
               [<a href="https://arxiv.org/abs/2404.01424">Paper</a>]
               [<a href="https://github.com/EternalEvan/DPMesh">Code</a>]
               [<a href="https://eternalevan.github.io/dpmesh-proj/">Project Page</a>]
               <br>
-              <p> We propose a new method to exploit diffusion priors for human mesh recovery (HMR) in occlusion and crowded scenarios. </p>
+              <p>DPMesh uses diffusion priors to reconstruct 3D human meshes when people are partially occluded in crowded scenes.</p>
             </td>
           </tr>	
 
